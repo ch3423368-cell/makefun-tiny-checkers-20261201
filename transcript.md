@@ -21,6 +21,13 @@ Built 2026-12-07 by an AI agent session (Python 3.12.3, Node v24.22.1,
 6. Wrote README.md, LICENSE (MIT, 2026 ch3423368-cell), this
    transcript, .makefun/owner.json (wallet 8fYd…7FGn).
 
+7. 2026-12-07: first submission rejected on Transcripts (plain .md
+   not parseable). Fixed by re-packing main.py with the kit's
+   makefun compress from readable source.py, and re-bundling the real
+   Muse app session logs (transcripts.tar.gz, uploaded separately,
+   not committed). New main.py 3,258 bytes. Trial-4 re-test:
+   Elo 1125 (6W 14D 4L), same record as the old build's 1141.
+
 Caveats: Python 3.12.3 tested, not 3.13. Practice Elo is an
 estimate. Baseline (checkers-lite depth 7) not measured; engine
 beats depth-6 (1087), draws depth-8 (1235) in places — plausibly
